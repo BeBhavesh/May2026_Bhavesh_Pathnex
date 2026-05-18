@@ -1,0 +1,13 @@
+today i learnt about
+
+1 Persistent Volume (PV)
+
+2 Persistent Volume Claim (PVC)
+
+3 StorageClass
+
+4 Dynamic Provisioning
+
+5 taints and tolerations
+
+6 node affinity and nodeselector
