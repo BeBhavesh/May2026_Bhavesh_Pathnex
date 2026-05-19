@@ -1,0 +1,12 @@
+Today i've larnt about,
+
+1 Kubernetes Pod Priority, PriorityClass & Preemption
+
+Very important production scheduling concept 
+
+Used for:
+✅ Critical workload protection
+✅ Intelligent scheduling
+✅ Resource starvation prevention
+
+2 Headless service
