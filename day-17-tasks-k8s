@@ -1,0 +1,15 @@
+today i learnt about 
+
+# Helm
+ - charts
+ - templates
+ - repo
+ - registeries
+ - releases
+
+# Helm commands like,
+install
+lint
+template
+repo add
+history etc
