@@ -1,0 +1,12 @@
+today i learnt about
+
+Terraform as IAC
+
+terraform init ,plan,apply,destroy
+
+terraform core components
+
+provider
+variables
+modules
+resources
