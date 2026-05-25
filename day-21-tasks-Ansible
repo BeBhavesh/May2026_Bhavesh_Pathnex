@@ -1,0 +1,91 @@
+🚀 Ansible Complete Bullet Point Notes 🔥
+Ansible → Automation & Configuration Management tool
+Developed By → Red Hat
+Language Used → YAML
+Architecture → Agentless
+Communication → SSH (Linux), WinRM (Windows)
+Control Node → Machine where Ansible installed
+Managed Nodes → Target servers managed by Ansible
+Inventory → File containing server IPs/hostnames
+Playbook → YAML automation file
+Module → Small prebuilt automation task
+Roles → Reusable automation structure
+Tasks → Actual operations performed
+become → Run task with sudo/root privileges
+vars → Variables for dynamic values
+handlers → Run only when change occurs
+notify → Triggers handlers
+tags → Run selected tasks only
+templates → Dynamic configuration files using Jinja2
+facts → System information gathered automatically
+loops → Repeat tasks multiple times
+register → Store task output
+when → Conditional execution
+vault → Encrypt secrets/passwords
+idempotency → Same playbook can run multiple times safely
+Dynamic Inventory → Auto-fetch cloud instances
+Static Inventory → Manual server list
+Ad-Hoc Commands → One-time quick automation commands
+ansible all -m ping → Connectivity check
+ansible-playbook → Run playbook
+apt module → Package installation for Ubuntu/Debian
+yum module → Package installation for RHEL/CentOS
+service module → Start/stop services
+copy module → Copy files to remote server
+user module → Create/manage users
+file module → Create/delete files/directories
+git module → Clone Git repositories
+shell module → Run shell commands
+command module → Run Linux commands safely
+cron module → Manage cron jobs
+systemd module → Manage systemd services
+lineinfile → Modify specific line in file
+blockinfile → Insert block of text in file
+handlers run only on changes → Saves unnecessary restarts
+YAML → Human-readable configuration language
+SSH key authentication → Secure remote access
+Agentless meaning → No software agent needed on target servers
+Temporary module execution → Ansible copies and removes modules automatically
+Push-based automation → Control node pushes configurations
+Pull-based tools → Puppet/Chef agents pull configs
+Roles improve → Reusability & cleaner structure
+Ansible Galaxy → Public role repository
+ansible.cfg → Main Ansible configuration file
+Inventory Groups → Organize servers logically
+Parallel Execution → Multiple servers managed simultaneously
+Forks → Number of parallel connections
+become_user → Execute as another user
+check mode → Dry run without changes
+verbose mode (-v) → Detailed logs
+--tags → Run selected tagged tasks
+--limit → Run on selected hosts only
+Jinja2 → Templating engine in Ansible
+host_vars → Variables for specific hosts
+group_vars → Variables for server groups
+include_tasks → Include task files dynamically
+import_playbook → Import another playbook
+handlers improve → Efficient service management
+Vault password file → Automate vault decryption
+ansible-doc → Module documentation command
+Ansible Tower/AWX → GUI & enterprise Ansible management
+AWX → Open-source version of Ansible Tower
+CI/CD Integration → Jenkins, GitHub Actions, GitLab CI
+Cloud Support → AWS, Azure, GCP
+Kubernetes Support → Configure K8s clusters
+Docker Automation → Install/manage containers
+Terraform + Ansible → Provision + Configure infrastructure
+DevOps Use Cases → Server setup, patching, deployments, monitoring
+Security Hardening → SSH configs, firewall configs, CIS compliance
+Zero Downtime Deployments → Rolling updates possible
+Multi-Tier Automation → Web, app, DB server management
+Immutable Infrastructure → Automated server recreation
+Ansible Pull → Managed node pulls configs itself
+Best Practice → Use roles, vault, modular playbooks
+Production Best Practice → Store playbooks in Git
+Production Best Practice → Use dynamic inventory
+Production Best Practice → Avoid hardcoded secrets
+Production Best Practice → Keep playbooks idempotent
+Production Best Practice → Separate dev/qa/prod inventories
+Real Workflow → Terraform creates EC2 → Ansible configures EC2
+Main Advantage → Simple, lightweight, agentless automation
+Biggest Interview Concept → Idempotency + Agentless Architecture

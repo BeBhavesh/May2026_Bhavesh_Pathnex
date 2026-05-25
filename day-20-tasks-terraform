@@ -1,0 +1,73 @@
+today i learnt about,
+
+Drift Detection → Detects manual infra changes outside Terraform
+
+Taint → Forces resource recreation
+
+Untaint → Removes forced recreation mark
+
+Refresh → Syncs state with real infrastructure
+
+Lifecycle → Controls resource behavior
+
+create_before_destroy → Creates new resource before deleting old
+
+prevent_destroy → Prevents accidental deletion
+
+depends_on → Creates manual dependency order
+
+Dynamic Blocks → Generate repeated configs dynamically
+
+terraform graph → Shows infrastructure dependency graph
+
+Target → Apply specific resource only
+
+Sensitive Variables → Hide secrets/passwords in logs
+
+Null Resource → Run custom scripts/commands
+
+State List → Shows all tracked resources
+
+State Show → Displays resource details from state
+
+State RM → Removes resource from Terraform state only
+
+Remote Backend → Stores state remotely (S3/Terraform Cloud)
+
+State Locking → Prevents simultaneous terraform apply
+
+for_each → Creates uniquely identified resources
+
+count → Creates numbered repeated resources
+
+Modules → Reusable Terraform code blocks
+
+Workspaces → Manage multiple environments
+
+Data Source → Read existing infrastructure info
+
+Import → Bring existing infra under Terraform management
+
+Drift → Difference between code and actual infra
+
+Provisioners → Execute commands after resource creation
+
+Dependency Graph → Terraform auto-manages infra order
+
+DevSecOps Integration → Security scanning with tfsec/Checkov
+
+Policy as Code → Security rules written as code
+
+Immutable Infrastructure → Replace infra instead of modifying
+
+Blue-Green Deployment → Zero downtime deployment strategy
+
+Remote State → Shared centralized state management
+
+Terraform Plan → Shows upcoming infrastructure changes
+
+Terraform Apply → Creates/updates infrastructure
+
+Terraform Destroy → Deletes infrastructure
+
+HCL → HashiCorp Configuration Language used in Terraform
