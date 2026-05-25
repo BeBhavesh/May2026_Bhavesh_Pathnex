@@ -1,0 +1,60 @@
+Jenkins → Open-source CI/CD automation tool for build, test, and deployment.
+CI/CD → Automates software integration and deployment pipeline.
+Jenkins Master → Controls jobs, pipelines, scheduling, and agents.
+Jenkins Agent → Executes actual build and deployment tasks.
+Jenkinsfile → Pipeline as Code stored inside Git repository.
+Declarative Pipeline → Simple structured pipeline syntax using Groovy.
+Scripted Pipeline → Advanced flexible Groovy-based pipeline scripting.
+Pipeline → Automated workflow containing stages and steps.
+Stage → Logical phase like Build, Test, Deploy.
+Steps → Actual commands executed inside stages.
+Post Block → Runs actions after pipeline completion/failure.
+Webhook → Automatically triggers Jenkins after GitHub push.
+Plugins → Extend Jenkins functionality with integrations/tools.
+Blue Ocean → Modern Jenkins pipeline visualization UI.
+Distributed Builds → Multiple agents execute jobs simultaneously.
+Shared Libraries → Reusable centralized pipeline code.
+Credentials Management → Securely stores passwords, tokens, SSH keys.
+Jenkins + Docker → Builds and pushes container images automatically.
+Jenkins + Kubernetes → Deploys applications into K8s/EKS clusters.
+Jenkins + Terraform → Automates infrastructure provisioning workflows.
+Jenkins + SonarQube → Performs code quality and static analysis.
+Jenkins + Trivy → Container vulnerability scanning integration.
+Pipeline as Code → CI/CD workflows managed through version control.
+Agent Any → Pipeline can run on any available Jenkins agent.
+Build Trigger → Starts pipeline automatically or manually.
+Freestyle Job → Traditional UI-based Jenkins job configuration.
+Multibranch Pipeline → Automatically creates pipelines for Git branches.
+SCM → Source Code Management integration like GitHub/GitLab.
+Jenkins Home → Stores jobs, plugins, configs, credentials, logs.
+Executor → Worker slot that runs builds on agents.
+Node → Jenkins master or agent machine.
+Labels → Used to target specific Jenkins agents.
+Build Artifact → Generated output like JAR, WAR, Docker image.
+Continuous Integration → Frequent code merge with automated testing.
+Continuous Delivery → Automated release with manual approval.
+Continuous Deployment → Fully automated production deployment.
+Rollback → Revert application to previous stable version.
+Blue-Green Deployment → Zero downtime deployment strategy.
+Canary Deployment → Gradual release to limited users first.
+DevSecOps → Security integrated into CI/CD pipeline.
+Parallel Stages → Multiple stages run simultaneously for speed.
+Jenkins Backup → Protect Jenkins configs, plugins, pipelines, credentials.
+High Availability → Multiple Jenkins instances for reliability.
+GitOps → Git repository becomes source of truth for deployments.
+Self-Hosted Jenkins → Managed on company infrastructure/cloud VM.
+CloudBees → Enterprise commercial Jenkins platform.
+Build Queue → Waiting jobs before execution.
+Workspace → Directory where Jenkins executes jobs.
+Downstream Job → Triggered after another job completes.
+Upstream Job → Parent job triggering other jobs.
+Jenkins Security → RBAC, HTTPS, credentials, restricted access.
+Agentless Execution → Kubernetes ephemeral agents dynamically created.
+Ephemeral Agents → Temporary agents destroyed after pipeline completion.
+Jenkins X → Kubernetes-native modern Jenkins version.
+Jenkins Best Practice → Store Jenkinsfile in Git repository.
+Jenkins Best Practice → Use agents for scalability.
+Jenkins Best Practice → Secure secrets using credentials manager.
+Jenkins Best Practice → Integrate automated testing and security scans.
+Jenkins Best Practice → Backup Jenkins home regularly.
+Jenkins Interview Key Point → Jenkins automates complete software delivery lifecycle
