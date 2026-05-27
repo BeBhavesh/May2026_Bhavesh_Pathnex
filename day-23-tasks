@@ -1,0 +1,19 @@
+🟢 Datadog Architecture 🚀
+Application / Server
+         ↓
+Datadog Agent
+         ↓
+Datadog Cloud Platform
+         ↓
+Dashboards + Alerts + Analytics
+
+The Datadog Agent collects metrics, logs, and traces from servers and applications and sends them to the Datadog platform.
+
+🟢 Main Components 🔥
+Component	Purpose
+Datadog Agent	Collects metrics and logs
+Dashboard	Visualizes system health
+Monitor	Sends alerts
+APM	Application performance monitoring
+Log Management	Centralized logging
+Synthetic Monitoring	API/UI testing
