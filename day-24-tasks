@@ -1,0 +1,24 @@
+🔥 EFK Stack Flow
+
+Applications & Kubernetes Pods
+⬇️
+Fluent Bit / Fluentd collects logs
+⬇️
+Elasticsearch stores & indexes logs
+⬇️
+Kibana visualizes logs with dashboards
+
+💡 Why EFK over ELK?
+
+✅ Lightweight log collection
+✅ Better Kubernetes integration
+✅ Lower CPU & memory usage
+✅ Real-time centralized logging
+✅ Faster troubleshooting & debugging
+
+🚀 Key Learnings
+
+🔹 Fluent Bit runs as DaemonSet in Kubernetes
+🔹 Elasticsearch stores logs as JSON documents
+🔹 Kibana provides real-time visualization & analytics
+🔹 EFK helps in observability, monitoring & root-cause analysis
