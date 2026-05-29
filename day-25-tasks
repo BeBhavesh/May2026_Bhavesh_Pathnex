@@ -1,0 +1,17 @@
+learnt about Kafka today
+
+
+
+Recently deep dived into Apache Kafka and understood why it is one of the most powerful technologies behind modern distributed systems and microservices architectures.
+
+Kafka enables applications to process massive amounts of real-time data reliably, efficiently, and at very high scale. ⚡
+
+🔥 Core Kafka Flow
+
+Producer
+⬇️
+Kafka Topic
+⬇️
+Partitions
+⬇️
+Consumers
