@@ -1,4 +1,4 @@
-- name: Install Nginx on Pathnex server
+- name: Install Nginx on Pathnex server 1
   hosts: all
   become: yes
 
